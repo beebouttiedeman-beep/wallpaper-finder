@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wallpaper-finder"
+version = "1.1.0"
+description = "AI Agent Skill & zero-config CLI to identify Steam Wallpaper Engine wallpapers from screenshots and monitor photos."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "Pillow>=9.0.0",
+]
+keywords = ["wallpaper-engine", "steam-workshop", "agent-skill", "reverse-image-search", "ai-agent"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+
+[project.scripts]
+we-finder = "scripts.we_finder:main"
